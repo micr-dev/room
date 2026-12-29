@@ -1,1 +1,1 @@
-export const bundleURL = "./room.compact.gz?v=39747b40798815878cdf";
+export const bundleURL = "./room.compact.gz?v=d02e900fc5c9acc38b30";

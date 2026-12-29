@@ -112,13 +112,13 @@
 
 [[redirects]]
   from = "/regular-projects"
-  to = "https://wip.micr.dev/"
+  to = "https://projects.micr.dev/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/big-projects"
-  to = "https://wip.micr.dev/"
+  to = "https://projects.micr.dev/"
   status = 301
   force = true
 

@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import { gunzipSync } from "node:zlib";
+import { decodeCompactPack } from "../src/compact-pack.js";
 for (const file of [
   "index.html",
   "room.compact.gz",
@@ -89,3 +91,25 @@ for (const code of [html, fs.readFileSync("public/run.js", "utf8")]) {
     assert.ok(fs.existsSync("public" + pathname), match[1]);
   }
 }
+
+// window.open resolves a link without a scheme against room.micr.dev, which
+// gives a 404, so every scene link must be absolute.
+const { document: room } = await decodeCompactPack(
+  Uint8Array.from(gunzipSync(fs.readFileSync("public/room.compact.gz"))).buffer,
+);
+const links = [];
+JSON.stringify(room, (_, value) => {
+  if (value?.type === "Link") links.push(value.url);
+  return value;
+});
+for (const url of links) assert.ok(URL.canParse(url), `absolute link: ${url}`);
+// The Projects folder has two items, big and small, with the same destination.
+assert.equal(
+  links.filter((url) => url === "https://projects.micr.dev/").length,
+  2,
+);
+for (const source of ["/regular-projects", "/big-projects"])
+  assert.equal(
+    vercel.redirects.find((rule) => rule.source === source).destination,
+    "https://projects.micr.dev/",
+  );

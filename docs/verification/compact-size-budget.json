@@ -1,9 +1,9 @@
 {
   "scope": "Decimal bytes. All document images and all posters, not a browser waterfall. Runtime gzip is an estimate dependent on HTTP compression. HTML/CSS/headers excluded. Deferred video/audio/fonts excluded.",
-  "modelBytes": 2757102,
+  "modelBytes": 2757107,
   "imageBytes": 729361,
-  "codeGzipEstimate": 158743,
-  "initialEstimatedBytes": 3645206,
+  "codeGzipEstimate": 158741,
+  "initialEstimatedBytes": 3645209,
   "images": [
     {
       "file": "assets/d53bf051096515d22599e5ffa459cbc6362d041a4633a546f775e499f2636e03.webp",
@@ -116,7 +116,7 @@
   ],
   "code": [
     {
-      "file": "public/runtime/startup-VULNLYCF.js",
+      "file": "public/runtime/startup-DAEVMGHZ.js",
       "raw": 617,
       "gzipEstimate": 374
     },
@@ -126,9 +126,9 @@
       "gzipEstimate": 8127
     },
     {
-      "file": "public/runtime/chunk-VIPXPBX2.js",
+      "file": "public/runtime/chunk-S7XGQWXI.js",
       "raw": 552285,
-      "gzipEstimate": 146226
+      "gzipEstimate": 146224
     },
     {
       "file": "public/runtime/chunk-3OY24NP7.js",
