@@ -62,12 +62,12 @@
     },
     {
       "source": "/regular-projects",
-      "destination": "https://wip.micr.dev/",
+      "destination": "https://projects.micr.dev/",
       "permanent": true
     },
     {
       "source": "/big-projects",
-      "destination": "https://wip.micr.dev/",
+      "destination": "https://projects.micr.dev/",
       "permanent": true
     },
     {

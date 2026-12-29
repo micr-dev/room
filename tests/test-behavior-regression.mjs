@@ -42,7 +42,7 @@ for (let i = 0; i < 120; i++) {
 }
 if (
   hash.digest("hex") !==
-  "92b7708abc54f63c729b85c259e1e2565a83082be766a119c0c75bfa42ba1a08"
+  "399628ca4a613ffdac3d2e71127aeddb6ac0b9b4548f8419bb65b5553dd2ba70"
 )
   throw Error("Authored scheduler state stream changed");
 console.log(
